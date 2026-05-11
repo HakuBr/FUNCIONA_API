@@ -1,0 +1,14 @@
+C:\Users\jp521\source\repos\APIsprint\APIsprint\bin\Debug\net10.0\APIsprint.exe
+C:\Users\jp521\source\repos\APIsprint\APIsprint\bin\Debug\net10.0\APIsprint.deps.json
+C:\Users\jp521\source\repos\APIsprint\APIsprint\bin\Debug\net10.0\APIsprint.runtimeconfig.json
+C:\Users\jp521\source\repos\APIsprint\APIsprint\bin\Debug\net10.0\APIsprint.dll
+C:\Users\jp521\source\repos\APIsprint\APIsprint\bin\Debug\net10.0\APIsprint.pdb
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\APIsprint.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\APIsprint.AssemblyInfoInputs.cache
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\APIsprint.AssemblyInfo.cs
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\APIsprint.csproj.CoreCompileInputs.cache
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\APIsprint.dll
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\refint\APIsprint.dll
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\APIsprint.pdb
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\APIsprint.genruntimeconfig.cache
+C:\Users\jp521\source\repos\APIsprint\APIsprint\obj\Debug\net10.0\ref\APIsprint.dll
